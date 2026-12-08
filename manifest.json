@@ -1,0 +1,54 @@
+{
+ "packs": [
+  {
+   "id": "phaseone",
+   "name": "Phase One",
+   "nameZH": "飞思",
+   "colorHex": "00AEEF",
+   "version": 1,
+   "dataURL": "phaseone.json",
+   "sensorCount": 21,
+   "lensGroupCount": 4
+  },
+  {
+   "id": "hasselblad",
+   "name": "Hasselblad",
+   "nameZH": "哈苏",
+   "colorHex": "FF7A00",
+   "version": 1,
+   "dataURL": "hasselblad.json",
+   "sensorCount": 12,
+   "lensGroupCount": 2
+  },
+  {
+   "id": "fujifilm",
+   "name": "Fujifilm",
+   "nameZH": "富士",
+   "colorHex": "B8B8BF",
+   "version": 1,
+   "dataURL": "fujifilm.json",
+   "sensorCount": 2,
+   "lensGroupCount": 1
+  },
+  {
+   "id": "leicas",
+   "name": "Leica S",
+   "nameZH": "徕卡 S",
+   "colorHex": "E20612",
+   "version": 1,
+   "dataURL": "leicas.json",
+   "sensorCount": 3,
+   "lensGroupCount": 1
+  },
+  {
+   "id": "leaf",
+   "name": "Leaf",
+   "nameZH": "利图",
+   "colorHex": "9999A1",
+   "version": 1,
+   "dataURL": "leaf.json",
+   "sensorCount": 11,
+   "lensGroupCount": 0
+  }
+ ]
+}
